@@ -1,0 +1,15 @@
+{
+  "name": "nanocss",
+  "version": "1.0.0",
+  "description": "NanoCSS Engine is a mini utility-first CSS generator that scans HTML and converts class names into CSS",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rabindra63"
+  },
+  "author": "rabindra nath dey",
+  "license": "MIT"
+}
